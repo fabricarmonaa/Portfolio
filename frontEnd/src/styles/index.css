@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.section-card {
+  @apply bg-white/70 dark:bg-slate-800/70 backdrop-blur rounded-2xl shadow-lg border border-slate-100/60 dark:border-slate-700/60;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent font-semibold;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-primary/90 transition-colors shadow-lg shadow-primary/30;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center px-5 py-3 rounded-full text-primary dark:text-accent border border-primary/30 dark:border-accent/50 hover:bg-primary/10 dark:hover:bg-accent/10 transition-colors;
+}
